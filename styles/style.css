@@ -741,8 +741,6 @@ body:has(:popover-open) {
     align-items: center;
     margin-top: 40px;
     cursor: pointer;
-    z-index: 1;
-
     position: sticky;
     bottom: 3%;
 
