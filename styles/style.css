@@ -547,7 +547,7 @@ h1 {
                 width: 100%;
                 aspect-ratio: 1/1;
                 object-fit: contain;
-                border: 2px solid var(--dark-accent);
+                border: 3px solid var(--dark-accent);
                 mix-blend-mode: multiply;
 
                 @media (min-width: 1024px) {
