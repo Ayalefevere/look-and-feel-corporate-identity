@@ -726,6 +726,10 @@ body:has(:popover-open) main {
   pointer-events: none;
 }
 
+body:has(:popover-open) {
+  overflow: hidden;
+}
+
 /* Filter button voor op de mobile */
 .filtericon {
     width: 70px;
